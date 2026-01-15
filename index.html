@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>jvs- Luxury Rooms, Events & Fine Dining</title>
+    
+    <!-- Fonts: Playfair Display for elegance, Lato for readability -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <!-- Logo - Edit hotel name here -->
+            <div class="logo">
+                <h1>Luxe Haven</h1>
+            </div>
+            
+            <!-- Navigation Links -->
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#rooms" class="nav-link">Rooms</a></li>
+                <li><a href="#events" class="nav-link">Events</a></li>
+                <li><a href="#dining" class="nav-link">Dining</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            
+            <!-- Mobile Menu Toggle -->
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section - Edit background image, heading, and text here -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h2 class="hero-subtitle">Welcome to Luxury</h2>
+            <h1 class="hero-title">Experience Elegance Beyond Compare</h1>
+            <p class="hero-description">Indulge in world-class hospitality, exquisite dining, and unforgettable events</p>
+            <div class="hero-buttons">
+                <a href="#rooms" class="btn btn-primary">Book Your Stay</a>
+                <a href="#about" class="btn btn-secondary">Discover More</a>
+            </div>
+        </div>
+        <!-- Scroll indicator -->
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+    <!-- About Section - Edit all text content here -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Our Story</span>
+                <h2 class="section-title">Where Luxury Meets Comfort</h2>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Since 1995, Luxe Haven has been the epitome of refined hospitality. Nestled in the heart of the city, our boutique hotel combines timeless elegance with modern sophistication.</p>
+                    
+                    <p>Every corner of our establishment tells a story of passion, dedication, and attention to detail. From our meticulously designed rooms to our award-winning cuisine, we create experiences that linger in memory long after your stay.</p>
+                    
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <div class="feature-number">150+</div>
+                            <div class="feature-label">Luxury Rooms</div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-number">3</div>
+                            <div class="feature-label">Fine Dining Restaurants</div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-number">5</div>
+                            <div class="feature-label">Event Spaces</div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-number">28+</div>
+                            <div class="feature-label">Years of Excellence</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-image">
+                    <!-- Replace with your hotel image -->
+                    <div class="image-placeholder" style="background: linear-gradient(135deg, #C9A063 0%, #8B6F47 100%);"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rooms Section - Edit room details, prices, and images here -->
+    <section class="rooms" id="rooms">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Accommodations</span>
+                <h2 class="section-title">Luxury Rooms & Suites</h2>
+            </div>
+            
+            <div class="rooms-grid">
+                <!-- Room Card 1 -->
+                <div class="room-card">
+                    <div class="room-image">
+                        <!-- Replace with your room image -->
+                        <div class="image-placeholder" style="background: linear-gradient(135deg, #2C3E50 0%, #34495E 100%);"></div>
+                        <div class="room-badge">Popular</div>
+                    </div>
+                    <div class="room-content">
+                        <h3 class="room-title">Deluxe Suite</h3>
+                        <p class="room-description">Spacious suite with panoramic city views, king-size bed, and marble bathroom</p>
+                        <ul class="room-amenities">
+                            <li>45 m² • King Bed</li>
+                            <li>City View • WiFi</li>
+                            <li>Mini Bar • Smart TV</li>
+                        </ul>
+                        <div class="room-footer">
+                            <div class="room-price">
+                                <span class="price-label">From</span>
+                                <span class="price-value">$299</span>
+                                <span class="price-period">/night</span>
+                            </div>
+                            <a href="#contact" class="btn btn-small">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Room Card 2 -->
+                <div class="room-card">
+                    <div class="room-image">
+                        <div class="image-placeholder" style="background: linear-gradient(135deg, #8E44AD 0%, #9B59B6 100%);"></div>
+                    </div>
+                    <div class="room-content">
+                        <h3 class="room-title">Executive Suite</h3>
+                        <p class="room-description">Premium suite with separate living area, workspace, and exclusive lounge access</p>
+                        <ul class="room-amenities">
+                            <li>65 m² • King Bed</li>
+                            <li>Ocean View • WiFi</li>
+                            <li>Lounge Access • Balcony</li>
+                        </ul>
+                        <div class="room-footer">
+                            <div class="room-price">
+                                <span class="price-label">From</span>
+                                <span class="price-value">$449</span>
+                                <span class="price-period">/night</span>
+                            </div>
+                            <a href="#contact" class="btn btn-small">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Room Card 3 -->
+                <div class="room-card">
+                    <div class="room-image">
+                        <div class="image-placeholder" style="background: linear-gradient(135deg, #C9A063 0%, #D4AF37 100%);"></div>
+                        <div class="room-badge">Luxury</div>
+                    </div>
+                    <div class="room-content">
+                        <h3 class="room-title">Presidential Suite</h3>
+                        <p class="room-description">Ultimate luxury with private terrace, jacuzzi, and personal butler service</p>
+                        <ul class="room-amenities">
+                            <li>120 m² • King Bed</li>
+                            <li>Panoramic View • WiFi</li>
+                            <li>Butler Service • Jacuzzi</li>
+                        </ul>
+                        <div class="room-footer">
+                            <div class="room-price">
+                                <span class="price-label">From</span>
+                                <span class="price-value">$899</span>
+                                <span class="price-period">/night</span>
+                            </div>
+                            <a href="#contact" class="btn btn-small">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Section - Edit event space details here -->
+    <section class="events" id="events">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Celebrations</span>
+                <h2 class="section-title">Unforgettable Events</h2>
+            </div>
+            
+            <div class="events-content">
+                <div class="events-text">
+                    <p class="lead-text">From intimate gatherings to grand celebrations, our versatile event spaces provide the perfect backdrop for your special moments.</p>
+                    
+                    <div class="event-types">
+                        <div class="event-type">
+                            <h3>Weddings</h3>
+                            <p>Create your dream wedding in our elegant ballroom with capacity for up to 300 guests. Full catering and planning services available.</p>
+                        </div>
+                        
+                        <div class="event-type">
+                            <h3>Corporate Events</h3>
+                            <p>State-of-the-art conference facilities with advanced AV equipment, high-speed internet, and professional support staff.</p>
+                        </div>
+                        
+                        <div class="event-type">
+                            <h3>Private Parties</h3>
+                            <p>Intimate gathering spaces for birthdays, anniversaries, and special celebrations with customized menus and decor.</p>
+                        </div>
+                    </div>
+                    
+                    <a href="#contact" class="btn btn-primary">Plan Your Event</a>
+                </div>
+                
+                <div class="events-gallery">
+                    <div class="gallery-item">
+                        <div class="image-placeholder" style="background: linear-gradient(135deg, #E74C3C 0%, #C0392B 100%);"></div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="image-placeholder" style="background: linear-gradient(135deg, #3498DB 0%, #2980B9 100%);"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dining Section - Edit restaurant details here -->
+    <section class="dining" id="dining">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Culinary Excellence</span>
+                <h2 class="section-title">Fine Dining Experiences</h2>
+            </div>
+            
+            <div class="dining-grid">
+                <!-- Restaurant 1 -->
+                <div class="dining-card">
+                    <div class="dining-icon">🍽️</div>
+                    <h3>La Belle Vie</h3>
+                    <p class="cuisine-type">French Cuisine</p>
+                    <p>Michelin-starred French restaurant featuring seasonal tasting menus and an extensive wine cellar.</p>
+                    <p class="dining-hours">Open: 6 PM - 11 PM</p>
+                </div>
+
+                <!-- Restaurant 2 -->
+                <div class="dining-card">
+                    <div class="dining-icon">🍣</div>
+                    <h3>Sakura Lounge</h3>
+                    <p class="cuisine-type">Japanese Fusion</p>
+                    <p>Contemporary Japanese cuisine with premium sushi, sashimi, and innovative fusion dishes.</p>
+                    <p class="dining-hours">Open: 12 PM - 10 PM</p>
+                </div>
+
+                <!-- Restaurant 3 -->
+                <div class="dining-card">
+                    <div class="dining-icon">☕</div>
+                    <h3>The Terrace Café</h3>
+                    <p class="cuisine-type">International</p>
+                    <p>All-day dining with international buffet breakfast, lunch, and à la carte dinner options.</p>
+                    <p class="dining-hours">Open: 6 AM - 11 PM</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section - Edit contact details here -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Get In Touch</span>
+                <h2 class="section-title">Contact Us</h2>
+            </div>
+            
+            <div class="contact-content">
+                <!-- Contact Form -->
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="tel" id="phone" name="phone" placeholder="Phone Number">
+                        </div>
+                        
+                        <div class="form-group">
+                            <select id="subject" name="subject" required>
+                                <option value="">Select Service</option>
+                                <option value="room">Room Booking</option>
+                                <option value="event">Event Planning</option>
+                                <option value="dining">Restaurant Reservation</option>
+                                <option value="other">General Inquiry</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+                    </form>
+                </div>
+                
+                <!-- Contact Information -->
+                <div class="contact-info">
+                    <div class="info-item">
+                        <div class="info-icon">📍</div>
+                        <div class="info-content">
+                            <h4>Address</h4>
+                            <p>123 Luxury Boulevard<br>Downtown District<br>New York, NY 10001</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">📞</div>
+                        <div class="info-content">
+                            <h4>Phone</h4>
+                            <p>+1 (555) 123-4567<br>+1 (555) 123-4568</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">✉️</div>
+                        <div class="info-content">
+                            <h4>Email</h4>
+                            <p>info@luxehaven.com<br>reservations@luxehaven.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">🕐</div>
+                        <div class="info-content">
+                            <h4>Reception Hours</h4>
+                            <p>24/7 Available<br>Check-in: 3 PM<br>Check-out: 12 PM</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Luxe Haven</h3>
+                    <p>Experience luxury hospitality at its finest. Your comfort is our priority.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#rooms">Rooms</a></li>
+                        <li><a href="#events">Events</a></li>
+                        <li><a href="#dining">Dining</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#rooms">Room Service</a></li>
+                        <li><a href="#dining">Restaurant</a></li>
+                        <li><a href="#events">Event Planning</a></li>
+                        <li><a href="#contact">Concierge</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">Twitter</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Luxe Haven Hotel. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">↑</button>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
